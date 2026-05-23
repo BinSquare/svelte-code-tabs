@@ -1,0 +1,53 @@
+{
+  "name": "svelte-code-tabs",
+  "version": "0.1.0",
+  "description": "VitePress-style code group tabs and container directives for mdsvex/SvelteKit",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./preprocessor": {
+      "types": "./src/preprocessor.d.ts",
+      "import": "./src/preprocessor.js"
+    },
+    "./code-group": {
+      "types": "./src/code-group.d.ts",
+      "import": "./src/code-group.js"
+    },
+    "./style.css": "./src/style.css"
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "svelte",
+    "sveltekit",
+    "mdsvex",
+    "code-tabs",
+    "code-group",
+    "vitepress",
+    "markdown",
+    "preprocessor",
+    "syntax-highlighting"
+  ],
+  "author": "BinBin He",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/binsquare/svelte-code-tabs.git"
+  },
+  "homepage": "https://github.com/binsquare/svelte-code-tabs#readme",
+  "peerDependencies": {
+    "svelte": ">=4.0.0",
+    "mdsvex": ">=0.11.0"
+  },
+  "peerDependenciesMeta": {
+    "mdsvex": {
+      "optional": true
+    }
+  }
+}
